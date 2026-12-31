@@ -44,6 +44,8 @@
 
 ### Task 1: `--version` in `main()`
 
+- [x] Task 1 done in `1e2fd33`: 9 tests pass; `python3 -m tally --version` prints `tally 0.1.0` and exits 0.
+
 **Files:**
 - Modify: `tally/__init__.py` (`main`, and its docstring)
 - Test: `tests/test_tally.py` (`CommandLineTests`)
