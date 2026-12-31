@@ -56,7 +56,7 @@
 - `test_usage_mentions_version`: `run_main()` with no arguments returns exit code 2, and `"--version"` appears in stderr.
 
 **Step 2: Run them and confirm they fail.**
-Run: `python3 -m unittest tests.test_tally -v` → Expected: `test_version_flag` and `test_usage_mentions_version` FAIL on their assertions: today the code returns 2 with an empty stdout, and the usage text has no `--version`. They must not fail on an import error. `test_version_flag_with_extra_argument_is_usage_error` already passes. It stays as a guard (guard) that the new branch matches only the sole argument.
+Run: `python3 -m unittest tests.test_tally -v` → Expected: `test_version_flag` and `test_usage_mentions_version` FAIL on their assertions: today the code returns 2 with an empty stdout, and the usage text has no `--version`. They must not fail on an import error. `test_version_flag_with_extra_argument_is_usage_error` already passes. It guards against the new branch accepting extra arguments.
 
 **Step 3: Implement** in `main(argv: list[str] | None = None) -> int` in `tally/__init__.py`:
 - Directly after `args` is built and before the usage check, `args == ["--version"]` writes `f"tally {__version__}\n"` to `sys.stdout` and returns 0.
