@@ -1,6 +1,6 @@
 # `--version` Flag Implementation Plan
 
-> **Status:** IN PROGRESS
+> **Status:** DONE
 
 > **For the executing agent:** implement this plan task by task with the ab-executing-plans skill, or the ab-subagent-driven-development or ab-orchestrate skill when the user picks one.
 
